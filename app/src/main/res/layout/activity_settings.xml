@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="48dp"
+        android:paddingEnd="48dp"
+        android:paddingTop="32dp"
+        android:paddingBottom="48dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/settings"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Tema -->
+        <TextView style="@style/SectionLabel" android:text="@string/theme" />
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnThemeSystem" style="@style/OptBtn" android:text="@string/theme_system" />
+            <Button android:id="@+id/btnThemeLight" style="@style/OptBtn" android:text="@string/theme_light" />
+            <Button android:id="@+id/btnThemeDark" style="@style/OptBtn" android:text="@string/theme_dark" />
+        </LinearLayout>
+
+        <!-- Acento -->
+        <TextView style="@style/SectionLabel" android:text="@string/accent" />
+        <LinearLayout
+            android:id="@+id/accentRow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" />
+
+        <!-- Fondo -->
+        <TextView style="@style/SectionLabel" android:text="@string/wallpaper" />
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnPickWallpaper" style="@style/OptBtn" android:text="@string/pick_wallpaper" />
+            <Button android:id="@+id/btnClearWallpaper" style="@style/OptBtn" android:text="@string/clear_wallpaper" />
+        </LinearLayout>
+
+        <!-- Disposición -->
+        <TextView style="@style/SectionLabel" android:text="@string/layout" />
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnLayoutGrid" style="@style/OptBtn" android:text="@string/layout_grid" />
+            <Button android:id="@+id/btnLayoutRow" style="@style/OptBtn" android:text="@string/layout_row" />
+        </LinearLayout>
+
+        <!-- Apps -->
+        <TextView style="@style/SectionLabel" android:text="@string/apps" />
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnResetHidden" style="@style/OptBtn" android:text="@string/reset_hidden" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="@string/help_text"
+            android:textSize="14sp"
+            android:alpha="0.7" />
+
+    </LinearLayout>
+</ScrollView>

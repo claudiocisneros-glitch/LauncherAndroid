@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Launcher TV</string>
+    <string name="settings">Ajustes</string>
+    <string name="empty_apps">No se encontraron apps.\nAsegurate de permitir el acceso a las apps instaladas.</string>
+    <string name="theme">Tema</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="accent">Color de acento</string>
+    <string name="wallpaper">Fondo</string>
+    <string name="pick_wallpaper">Elegir imagen</string>
+    <string name="clear_wallpaper">Quitar fondo</string>
+    <string name="layout">Disposición</string>
+    <string name="layout_grid">Grilla</string>
+    <string name="layout_row">Filas</string>
+    <string name="apps">Apps</string>
+    <string name="reset_hidden">Restablecer apps ocultas</string>
+    <string name="help_text">En la pantalla principal, mantené OK sobre una app para marcarla como favorita, ocultarla o moverla.</string>
+</resources>
